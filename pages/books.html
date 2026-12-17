@@ -1,0 +1,105 @@
+---
+layout: default
+title: "Catalog"
+description: "Browse books published by Owlsmith Publishing, featuring The Radiants by Lucifer Read (Book 1 of the Heliopaides saga)."
+permalink: /books/
+redirect_from:
+  - /books.html
+  - /catalog/
+  - /catalog.html
+---
+
+<section class="page-header">
+    <div class="container">
+        <p class="eyebrow">Owlsmith Publishing</p>
+        <h1>Catalog</h1>
+        <p class="page-intro">
+            Published editions and upcoming titles from Owlsmith Publishing.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <article class="catalog-entry">
+            <div class="catalog-cover">
+                <img src="{{ '/assets/images/radiant_cover_800w.webp' | relative_url }}"
+                     srcset="{{ '/assets/images/radiant_cover_400w.webp' | relative_url }} 400w,
+                             {{ '/assets/images/radiant_cover_800w.webp' | relative_url }} 800w,
+                             {{ '/assets/images/radiant_cover_1200w.webp' | relative_url }} 1200w"
+                     sizes="(max-width: 768px) 80vw, 320px"
+                     alt="The Radiants Book Cover">
+                <p class="imprint-credit">Published by Owlsmith Publishing</p>
+                <p class="cover-caption">Cover art by <a href="https://adamfyda.com/" target="_blank" rel="noopener noreferrer">Adam Fyda</a></p>
+            </div>
+
+            <div class="catalog-body">
+                <div class="badge-row">
+                    <span class="badge badge-gold">Out Now</span>
+                    <span class="badge">Ebook &amp; Paperback</span>
+                    <span class="badge">Also on Kindle+</span>
+                </div>
+
+                <h2>The Radiants</h2>
+                <p class="book-subtitle">Book 1 of the <em>Heliopaides</em> saga &middot; Written by <a href="{{ site.author_site.url }}" target="_blank" rel="noopener noreferrer">Lucifer Read</a></p>
+
+                <p class="book-hook">
+                    On a world that has never known night, the coming eclipse will spark a fight for survival&mdash;and expose the truth buried in its own shadow.
+                </p>
+
+                <div class="book-synopsis">
+                    <p><strong>Their sun had never set&mdash;until now.</strong></p>
+                    <p>
+                        When the Mintaka discovers a moon orbiting his world, it may spell doom for all radiants: an eclipse
+                        that will last for millennia. But when his warnings are met with resistance, he must fight not only
+                        to prove the eclipse is real, but to convince the radiants to prepare for it. As rival families turn
+                        against one another, old loyalties fracture and new alliances form.
+                    </p>
+                    <p>
+                        Adham is a teacher caught between the family he left behind and the one that has taken him in.
+                        When he is given an ancient journal to decipher, what begins as an intriguing task may hold the key
+                        to surviving the coming eclipse.
+                    </p>
+                    <p>
+                        Nox is born beneath the threat of extinction. When tragedy tears her from her family, she is
+                        forced to find another&mdash;only to discover that survival may mean becoming a pawn in a conflict she
+                        barely understands.
+                    </p>
+                    <p>
+                        As the shadow draws near, who will stand beneath the fading light&mdash;and who will survive to see
+                        what waits beyond?
+                    </p>
+                    <p class="comp-line">
+                        For readers of N. K. Jemisin and Adrian Tchaikovsky, <em>The Radiants</em> is the first book in the
+                        <em>Heliopaides</em> saga&mdash;an epic tale of a civilisation built on sunlight, and the darkness
+                        waiting to reclaim it.
+                    </p>
+                </div>
+
+                <blockquote class="endorsement">
+                    <p>&ldquo;Fresh, imaginative, and wonderfully immersive.&rdquo;</p>
+                    <footer>&mdash; P. J. Hoover, author of <em>The Hidden Code</em></footer>
+                </blockquote>
+
+                <div class="spotlight-actions">
+                    <a href="https://books2read.com/u/3ng52o" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Order Your Copy</a>
+                    <a href="{{ site.author_site.url }}/books/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Read Preview on LuciferRead.com &#8599;</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- UPCOMING PLACEHOLDER -->
+        <aside class="upcoming-strip" aria-label="Upcoming titles">
+            <div>
+                <p class="eyebrow">In Development</p>
+                <h3>Heliopaides saga &mdash; Book 2</h3>
+                <p>
+                    The next chapter in the <em>Heliopaides</em> saga is currently underway. Follow live writing progress and release announcements on the author&rsquo;s site.
+                </p>
+            </div>
+            <a href="{{ site.author_site.url }}/newsletter/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                Follow Progress &#8599;
+            </a>
+        </aside>
+    </div>
+</section>

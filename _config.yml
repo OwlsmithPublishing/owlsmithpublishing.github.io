@@ -1,0 +1,45 @@
+# ==============================================================================
+# JEKYLL CONFIGURATION FILE (_config.yml) — OWLSMITH PUBLISHING
+# ==============================================================================
+# Pre-configured for GitHub Pages (free tier).
+# Whenever you change this file locally, restart `jekyll serve` for changes to apply.
+
+# --- SITE IDENTITY ---
+title: "Owlsmith Publishing"
+tagline: "Independent Speculative & Science Fiction Publishing"
+description: "Owlsmith Publishing is an independent publishing imprint home to Lucifer Read's epic science fiction, including The Radiants (Book 1 of the Heliopaides saga)."
+
+author:
+  name: "Owlsmith Publishing"
+
+# --- LINKS & IMPERATIVE REFERENCES ---
+# Primary author website to direct readers for news, previews, and author updates
+author_site:
+  name: "Lucifer Read"
+  url: "https://luciferread.com"
+
+# --- URL SETTINGS (GitHub Pages) ---
+# For a dedicated user/org GitHub Pages site (e.g. https://owlsmithpublishing.github.io),
+# keep baseurl empty ("") and set url to your GitHub Pages URL.
+# If you later host inside a project repo (e.g. https://username.github.io/owlsmith-publishing),
+# set baseurl: "/owlsmith-publishing" and url: "https://username.github.io".
+baseurl: ""
+url: "https://owlsmithpublishing.com"
+
+# --- ANALYTICS (GoatCounter) ---
+# Enter your GoatCounter site code (the subdomain in https://<code>.goatcounter.com).
+# Leave empty ("") to disable GoatCounter.
+goatcounter_code: "owlsmith-publishing"
+
+# --- THEME & PLUGINS ---
+theme: null
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% seo %}
+
+    <!-- Additional SEO & Open Graph fallbacks -->
+    <meta name="author" content="{{ site.author.name | default: 'Owlsmith Publishing' }}">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | relative_url }}">
+
+    <!-- Main Stylesheet (uses self-hosted SIL OFL 1.1 fonts in assets/fonts/) -->
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- NAVIGATION BAR -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="{{ '/' | relative_url }}" class="nav-brand">
+                <img class="brand-mark" src="{{ '/assets/images/owlsmith-head.svg' | relative_url }}" width="26" height="30" alt="" aria-hidden="true">
+                <span>OWLSMITH PUBLISHING</span>
+            </a>
+
+            <button class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links">
+                <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="is-active"{% endif %}>Home</a>
+                <a href="{{ '/books/' | relative_url }}"{% if page.url == '/books/' %} class="is-active"{% endif %}>Catalog</a>
+                <a href="{{ site.author_site.url }}" target="_blank" rel="noopener noreferrer">{{ site.author_site.name }} &#8599;</a>
+                <a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} class="is-active"{% endif %}>Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+        {{ content }}
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img class="brand-mark" src="{{ '/assets/images/owlsmith-head.svg' | relative_url }}" width="21" height="24" alt="" aria-hidden="true">
+                <span>Owlsmith Publishing</span>
+            </div>
+
+            <p class="footer-tagline">
+                Independent publishing imprint for the works of
+                <a href="{{ site.author_site.url }}" target="_blank" rel="noopener noreferrer">{{ site.author_site.name }}</a>.
+            </p>
+
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="{{ '/' | relative_url }}">Home</a>
+                <span aria-hidden="true">&middot;</span>
+                <a href="{{ '/books/' | relative_url }}">Catalog</a>
+                <span aria-hidden="true">&middot;</span>
+                <a href="{{ '/contact/' | relative_url }}">Contact</a>
+                <span aria-hidden="true">&middot;</span>
+                <a href="{{ site.author_site.url }}" target="_blank" rel="noopener noreferrer">LuciferRead.com</a>
+                <span aria-hidden="true">&middot;</span>
+                <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a>
+            </nav>
+
+            <p class="footer-meta">
+                &copy; {{ site.time | date: '%Y' }} Owlsmith Publishing. All rights reserved.
+                &nbsp;|&nbsp;
+                Hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>.
+            </p>
+        </div>
+    </footer>
+
+    <script src="{{ '/assets/scripts/nav.js' | relative_url }}"></script>
+    {% if site.goatcounter_code and site.goatcounter_code != "" and site.goatcounter_code != "YOUR_GOATCOUNTER_CODE" %}
+    <!-- GoatCounter Analytics -->
+    <script data-goatcounter="https://{{ site.goatcounter_code }}.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+    {% endif %}
+</body>
+
+</html>
